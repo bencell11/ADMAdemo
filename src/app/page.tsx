@@ -64,7 +64,12 @@ export default function Home() {
       </nav>
 
       {/* Hero Section */}
-      <section id="home" className="relative min-h-screen flex items-center justify-center bg-[url('https://www.admawatch.com/cdn/shop/files/pexels-mutecevvil-12509749.jpg?v=1738933186&width=3840')] bg-cover bg-center bg-fixed">
+      <section id="home" className="relative min-h-screen flex items-center justify-center overflow-hidden">
+        {/* Background Image - Fixed on desktop, scroll on mobile */}
+        <div
+          className="absolute inset-0 bg-[url('https://www.admawatch.com/cdn/shop/files/pexels-mutecevvil-12509749.jpg?v=1738933186&width=3840')] bg-cover bg-center md:bg-fixed"
+          style={{ minHeight: '100%' }}
+        />
         {/* Overlay */}
         <div className="absolute inset-0 bg-gradient-to-b from-black/20 via-black/30 to-black/90" />
 
